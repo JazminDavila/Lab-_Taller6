@@ -1,0 +1,67 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jazmín\Downloads\TALLER 6\ETAPA C.net
+Start Time: Mon Dec 14 00:53:46 2026
+
+.step eq=1
+solver = Normal
+Maximum thread count: 2
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n003 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+
+.step eq=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step eq=3
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.793 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\Jazmín\Downloads\TALLER 6\ETAPA C.net
+
+
+Measurement: ipico
+  step	MAX(I(RL))	FROM	TO
+     1	40.3805809021	0.001	0.04
+     2	39.561832428	0.001	0.04
+     3	34.9372520447	0.001	0.04
+
+Measurement: vpico
+  step	MAX(V(P))	FROM	TO
+     1	2019.02905273	0.001	0.04
+     2	1978.09155273	0.001	0.04
+     3	1746.86254883	0.001	0.04
+
+Measurement: imin
+  step	MIN(I(RL))	FROM	TO
+     1	-0.324188143015	0.001	0.04
+     2	-0.644390940666	0.001	0.04
+     3	1.87438928378e-07	0.001	0.04
+
+Measurement: eent
+  step	INTEG(V(P)*I(RL))	FROM	TO
+     1	199.963101437	0.001	0.04
+     2	179.96679083	0.001	0.04
+     3	159.976345789	0.001	0.04
+
+Measurement: tpico
+  step	time	at
+     1	0.00247736056368	0.00247736056368
+     2	0.00242436056368	0.00242436056368
+     3	0.00237536056582	0.00237536056582
+
+Measurement: t10_abs
+  step	time	at
+     1	0.00685380052349	0.00685380052349
+     2	0.00634756160032	0.00634756160032
+     3	0.00814505201743	0.00814505201743
+
+Measurement: t10
+  step	(t10_abs - 1m)*1000
+     1	5.85380052349
+     2	5.34756160032
+     3	7.14505201743

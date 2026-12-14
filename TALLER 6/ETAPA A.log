@@ -1,0 +1,107 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\Jazmín\Downloads\TALLER 6\ETAPA A.net
+Start Time: Mon Dec 14 00:31:52 2026
+
+.step r_val=25
+solver = Normal
+Maximum thread count: 2
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n003 is floating.
+
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=75
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=125
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step r_val=175
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 5.271 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\Jazmín\Downloads\TALLER 6\ETAPA A.net
+
+
+Measurement: ipico
+  step	MAX(I(RL))	FROM	TO
+     1	54.0928001404	0.001	0.04
+     2	40.3805809021	0.001	0.04
+     3	32.0262260437	0.001	0.04
+     4	26.4476451874	0.001	0.04
+     5	22.4779205322	0.001	0.04
+     6	19.5181465149	0.001	0.04
+     7	17.2313365936	0.001	0.04
+
+Measurement: vpico
+  step	MAX(V(P))	FROM	TO
+     1	1352.32006836	0.001	0.04
+     2	2019.02905273	0.001	0.04
+     3	2401.96679688	0.001	0.04
+     4	2644.76464844	0.001	0.04
+     5	2809.73999023	0.001	0.04
+     6	2927.72192383	0.001	0.04
+     7	3015.48388672	0.001	0.04
+
+Measurement: imin
+  step	MIN(I(RL))	FROM	TO
+     1	-9.29983329773	0.001	0.04
+     2	-0.324188143015	0.001	0.04
+     3	3.51173775925e-06	0.001	0.04
+     4	3.51173775925e-06	0.001	0.04
+     5	3.51173775925e-06	0.001	0.04
+     6	3.51173753188e-06	0.001	0.04
+     7	3.51173753188e-06	0.001	0.04
+
+Measurement: eent
+  step	INTEG(V(P)*I(RL))	FROM	TO
+     1	171.374506234	0.001	0.04
+     2	199.963101437	0.001	0.04
+     3	211.737051985	0.001	0.04
+     4	218.159741361	0.001	0.04
+     5	222.2038205	0.001	0.04
+     6	224.983769107	0.001	0.04
+     7	227.009914832	0.001	0.04
+
+Measurement: tpico
+  step	time	at
+     1	0.0026973605601	0.0026973605601
+     2	0.00247736056368	0.00247736056368
+     3	0.00231536056725	0.00231536056725
+     4	0.00219036057082	0.00219036057082
+     5	0.00209136057439	0.00209136057439
+     6	0.00200836057796	0.00200836057796
+     7	0.00194036058153	0.00194036058153
+
+Measurement: t10_abs
+  step	time	at
+     1	0.00563495663988	0.00563495663988
+     2	0.00685380052349	0.00685380052349
+     3	0.00909688637063	0.00909688637063
+     4	0.0114358861237	0.0114358861237
+     5	0.013710379047	0.013710379047
+     6	0.0159577486646	0.0159577486646
+     7	0.0181936139149	0.0181936139149
+
+Measurement: t10
+  step	(t10_abs - 1m)*1000
+     1	4.63495663988
+     2	5.85380052349
+     3	8.09688637063
+     4	10.4358861237
+     5	12.710379047
+     6	14.9577486646
+     7	17.1936139149
